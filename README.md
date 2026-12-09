@@ -11,7 +11,7 @@
 ## 👋 Chi sono
 
 - 🎓 Laureato in **Informatica** all'Università di Salerno, oggi al primo anno della **Laurea Magistrale in Software Engineering & IT Management**
-- 🏛️ Mi interessano le **architetture software**, la **qualità del codice** e l'uso degli **LLM** nel processo di sviluppo
+- 🧩 Nei miei progetti ho approfondito **CI/CD**, **Docker**, **LLM e sistemi multi-agente**, **architetture software** e **code quality** (testing, mutation testing, analisi statica)
 - 🤝 Abituato al lavoro in team: branch, pull request e code review su repository condivisi
 - 🚀 Mi piace andare oltre il programma dei corsi: Angular, Spring, Docker e LaTeX li ho imparati da solo, sui progetti
 - ♟️ Fuori dal codice: palestra, corsa e scacchi

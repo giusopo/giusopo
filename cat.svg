@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" role="img" aria-label="Un gatto che gioca con un gomitolo">
+  <style>
+    .o{stroke:#7a3f12;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+    .st{fill:none;stroke:#b8611f;stroke-width:2.6;stroke-linecap:round}
+    .wk{fill:none;stroke:#a87a55;stroke-width:.9;stroke-linecap:round;opacity:.85}
+    .tail{transform-origin:52px 110px;animation:tail 2.8s ease-in-out infinite}
+    .head{transform-origin:132px 84px;animation:tilt 3.2s ease-in-out infinite}
+    .paw{transform-origin:122px 96px;animation:bat 1.6s ease-in-out infinite}
+    .ball{animation:push 1.6s ease-in-out infinite}
+    .wind{transform-origin:178px 113px;animation:roll 1.6s ease-in-out infinite}
+    .pup{animation:look 1.6s ease-in-out infinite}
+    .lid{transform-box:fill-box;transform-origin:center;animation:blink 4.6s infinite}
+    .ear{transform-origin:156px 46px;animation:twitch 5.3s infinite}
+    .hit{opacity:0;animation:hit 1.6s ease-out infinite}
+    .thread{animation:thread 1.6s ease-in-out infinite}
+    .bell{transform-origin:140px 86px;animation:bell 1.6s ease-in-out infinite}
+    @keyframes bell{0%,50%,100%{transform:rotate(0)}58%{transform:rotate(14deg)}70%{transform:rotate(-10deg)}82%{transform:rotate(5deg)}}
+    @keyframes tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+    @keyframes tilt{0%,100%{transform:rotate(0)}50%{transform:rotate(3deg)}}
+    @keyframes bat{0%,100%{transform:rotate(0)}35%{transform:rotate(-30deg)}52%{transform:rotate(5deg)}66%{transform:rotate(0)}}
+    @keyframes push{0%,50%{transform:translateX(0)}62%{transform:translateX(4px)}85%,100%{transform:translateX(0)}}
+    @keyframes roll{0%,50%{transform:rotate(0)}64%{transform:rotate(38deg)}100%{transform:rotate(0)}}
+    @keyframes look{0%,100%{transform:translate(0,0)}35%{transform:translate(.6px,-1px)}55%{transform:translate(1.6px,1.2px)}}
+    @keyframes blink{0%,90%,100%{transform:scaleY(0)}94%{transform:scaleY(1)}}
+    @keyframes twitch{0%,80%,86%,100%{transform:rotate(0)}83%{transform:rotate(9deg)}}
+    @keyframes hit{0%,50%{opacity:0;transform:translateX(0)}55%{opacity:1}75%{opacity:0;transform:translateX(3px)}100%{opacity:0}}
+    @keyframes thread{0%,50%,100%{transform:translateX(0)}62%{transform:translateX(2px)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <radialGradient id="fur" cx=".45" cy=".35" r=".75">
+      <stop offset="0" stop-color="#f6b267"/><stop offset="1" stop-color="#e08a3c"/>
+    </radialGradient>
+    <radialGradient id="yarn" cx=".38" cy=".32" r=".8">
+      <stop offset="0" stop-color="#5fd0ad"/><stop offset=".6" stop-color="#2aa882"/><stop offset="1" stop-color="#1a7a63"/>
+    </radialGradient>
+    <radialGradient id="iris" cx=".5" cy=".45" r=".6">
+      <stop offset="0" stop-color="#d9ec8a"/><stop offset="1" stop-color="#8fbf3c"/>
+    </radialGradient>
+    <clipPath id="ballclip"><circle cx="178" cy="113" r="14.5"/></clipPath>
+    <clipPath id="eyeL"><ellipse cx="129" cy="60" rx="6.2" ry="5.6"/></clipPath>
+    <clipPath id="eyeR"><ellipse cx="151" cy="60" rx="6.2" ry="5.6"/></clipPath>
+  </defs>
+
+  <!-- ombra a terra -->
+  <ellipse cx="112" cy="129" rx="84" ry="5" fill="#000" opacity=".13"/>
+
+  <!-- filo libero del gomitolo -->
+  <path class="thread" d="M166 121 C152 131 136 125 122 129 C110 132 100 127 92 130 C86 132 82 129 85 126" fill="none" stroke="#1f8c6c" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- coda -->
+  <g class="tail">
+    <path class="o" fill="url(#fur)" d="M54 113 C32 121 10 111 11 88 C12 74 22 64 30 68 C36 71 33 78 29 81 C22 88 24 100 37 104 C45 106 50 104 55 101 Z"/>
+    <path class="st" d="M16 94 C20 92 22 90 23 87"/>
+    <path class="st" d="M20 104 C24 101 26 99 27 96"/>
+    <path class="st" d="M30 110 C32 106 34 104 36 103"/>
+    <path class="st" d="M21 73 C24 74 26 76 27 78"/>
+    <path d="M28 68 C33 69 34 75 30 79 C27 75 26 71 28 68 Z" fill="#fdf1e0"/>
+  </g>
+
+  <!-- corpo -->
+  <path class="o" fill="url(#fur)" d="M50 120 C36 117 33 100 39 88 C47 72 70 65 93 67 C111 69 125 76 131 89 C135 99 133 113 127 121 Z"/>
+  <!-- strisce sul dorso -->
+  <path class="st" d="M62 74 C66 80 67 85 66 90"/>
+  <path class="st" d="M75 69 C79 76 80 82 79 87"/>
+  <path class="st" d="M88 67 C92 74 93 79 92 84"/>
+  <path class="st" d="M101 69 C104 75 105 79 104 83"/>
+  <!-- pancia chiara -->
+  <path d="M84 121 C88 108 104 100 118 104 C126 108 128 116 126 121 Z" fill="#fdf1e0"/>
+  <!-- coscia e zampa posteriore -->
+  <path class="o" fill="url(#fur)" d="M42 108 C40 94 52 86 64 88 C76 90 80 102 76 112 C72 120 58 122 48 118 C44 116 42 112 42 108 Z"/>
+  <path class="st" d="M50 96 C55 98 58 101 59 105"/>
+  <path class="st" d="M47 104 C51 106 53 109 54 112"/>
+  <ellipse class="o" cx="68" cy="121" rx="12" ry="5.2" fill="#fdf1e0"/>
+  <path d="M63 119 v3 M68 118.5 v3.5 M73 119 v3" stroke="#d9b48c" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- zampa anteriore appoggiata -->
+  <path class="o" fill="url(#fur)" d="M106 98 C104 108 104 116 106 121 L118 121 C119 114 119 106 118 98 Z"/>
+  <ellipse class="o" cx="113" cy="122" rx="9.5" ry="4.8" fill="#fdf1e0"/>
+  <path d="M109 120 v3 M113 119.5 v3.5 M117 120 v3" stroke="#d9b48c" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- gomitolo -->
+  <g class="ball">
+    <circle class="o" cx="178" cy="113" r="14.5" fill="url(#yarn)" style="stroke:#13604d"/>
+    <g clip-path="url(#ballclip)">
+      <g class="wind" fill="none" stroke-linecap="round">
+        <g stroke="#13604d" stroke-width="1.2" opacity=".75">
+          <ellipse cx="178" cy="113" rx="16" ry="6" transform="rotate(-35 178 113)"/>
+          <ellipse cx="178" cy="113" rx="16" ry="10" transform="rotate(-35 178 113)"/>
+          <ellipse cx="178" cy="113" rx="16" ry="3" transform="rotate(-35 178 113)"/>
+          <ellipse cx="178" cy="113" rx="6" ry="16" transform="rotate(25 178 113)"/>
+          <ellipse cx="178" cy="113" rx="11" ry="16" transform="rotate(25 178 113)"/>
+        </g>
+        <g stroke="#8fe3c8" stroke-width="1" opacity=".7">
+          <ellipse cx="178" cy="113" rx="16" ry="8" transform="rotate(-35 178 113)"/>
+          <ellipse cx="178" cy="113" rx="8.5" ry="16" transform="rotate(25 178 113)"/>
+          <path d="M166 106 C172 101 182 100 188 104"/>
+        </g>
+      </g>
+    </g>
+    <ellipse cx="172" cy="106" rx="4" ry="2.4" fill="#fff" opacity=".35" transform="rotate(-30 172 106)"/>
+  </g>
+
+  <!-- segni d'impatto -->
+  <g class="hit" fill="none" stroke="#e08a3c" stroke-width="1.6" stroke-linecap="round">
+    <path d="M193 98 l4 -4"/><path d="M196 106 l5 -1"/><path d="M190 92 l1 -5"/>
+  </g>
+
+  <!-- zampa anteriore che colpisce -->
+  <g class="paw">
+    <path class="o" fill="url(#fur)" d="M116 90 C130 86 148 92 160 101 C163 104 162 109 158 110 C146 108 130 104 118 104 C111 103 110 92 116 90 Z"/>
+    <path class="st" d="M131 92 C132 96 132 99 131 102"/>
+    <path class="st" d="M142 95 C143 99 143 102 142 105"/>
+    <ellipse class="o" cx="161" cy="106" rx="6.6" ry="5.4" fill="#fdf1e0" transform="rotate(25 161 106)"/>
+    <path d="M161 102 l2 2 M163.5 105 l2 1.5 M161 108.6 l2.2 .8" stroke="#d9b48c" stroke-width="1" stroke-linecap="round"/>
+    <ellipse cx="159" cy="107" rx="2.2" ry="1.6" fill="#f4a6b0" transform="rotate(25 159 107)"/>
+  </g>
+
+  <!-- testa -->
+  <g class="head">
+    <!-- orecchie -->
+    <path class="o" fill="url(#fur)" d="M115 54 C114 42 117 30 121 23 C128 28 134 36 137 44 Z"/>
+    <path d="M119 47 C119 39 121 33 123 29 C127 33 130 38 131 43 Z" fill="#f4a6b0"/>
+    <path d="M121 46 l3 -8 M124 46 l3 -6 M127 45 l2 -4" stroke="#fdf1e0" stroke-width="1" stroke-linecap="round"/>
+    <g class="ear">
+      <path class="o" fill="url(#fur)" d="M143 44 C146 36 152 28 159 23 C163 30 166 42 165 54 Z"/>
+      <path d="M149 43 C151 37 154 33 157 29 C160 34 161 39 161 47 Z" fill="#f4a6b0"/>
+      <path d="M159 46 l-2 -8 M156 45 l-2 -6 M153 44 l-1 -4" stroke="#fdf1e0" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <!-- muso -->
+    <path class="o" fill="url(#fur)" d="M140 39 C158 39 168 50 167 63 C166 75 156 84 140 84 C124 84 113 75 112 63 C111 50 122 39 140 39 Z"/>
+    <!-- ciuffi sulle guance -->
+    <path class="o" fill="url(#fur)" d="M113 66 L107 70 L113 72 L108 77 L116 77 Z" style="stroke-width:1.6"/>
+    <path class="o" fill="url(#fur)" d="M166 66 L172 70 L166 72 L171 77 L163 77 Z" style="stroke-width:1.6"/>
+    <!-- strisce sulla fronte -->
+    <path class="st" d="M140 42 v8"/><path class="st" d="M133 43 C134 46 135 48 135 50"/><path class="st" d="M147 43 C146 46 145 48 145 50"/>
+    <path class="st" d="M114 60 C117 60 119 61 120 62" style="stroke-width:2"/><path class="st" d="M166 60 C163 60 161 61 160 62" style="stroke-width:2"/>
+    <!-- muso chiaro -->
+    <path d="M128 76 C128 68 134 65 140 65 C146 65 152 68 152 76 C152 81 146 83 140 83 C134 83 128 81 128 76 Z" fill="#fdf1e0"/>
+    <!-- occhi -->
+    <ellipse cx="129" cy="60" rx="6.2" ry="5.6" fill="url(#iris)" stroke="#3d2a12" stroke-width="1.2"/>
+    <ellipse cx="151" cy="60" rx="6.2" ry="5.6" fill="url(#iris)" stroke="#3d2a12" stroke-width="1.2"/>
+    <g class="pup">
+      <g clip-path="url(#eyeL)"><ellipse cx="130" cy="60.5" rx="1.9" ry="4.6" fill="#1f2328"/><circle cx="131.6" cy="58" r="1.2" fill="#fff"/></g>
+      <g clip-path="url(#eyeR)"><ellipse cx="152" cy="60.5" rx="1.9" ry="4.6" fill="#1f2328"/><circle cx="153.6" cy="58" r="1.2" fill="#fff"/></g>
+    </g>
+    <!-- palpebre (blink) -->
+    <g class="lid"><ellipse cx="129" cy="60" rx="7.4" ry="6.9" fill="#eb9a4f"/><path d="M123.4 60.5 Q129 64 134.6 60.5" fill="none" stroke="#3d2a12" stroke-width="1.3" stroke-linecap="round"/></g>
+    <g class="lid"><ellipse cx="151" cy="60" rx="7.4" ry="6.9" fill="#eb9a4f"/><path d="M145.4 60.5 Q151 64 156.6 60.5" fill="none" stroke="#3d2a12" stroke-width="1.3" stroke-linecap="round"/></g>
+    <!-- naso e bocca -->
+    <path d="M137 69.5 L143 69.5 L140 73 Z" fill="#e07a8a" stroke="#a8505d" stroke-width=".8" stroke-linejoin="round"/>
+    <path d="M140 73 v2.4 M140 75.4 C138.6 77.6 136 77.6 135 76 M140 75.4 C141.4 77.6 144 77.6 145 76" fill="none" stroke="#7a3f12" stroke-width="1.1" stroke-linecap="round"/>
+    <!-- baffi -->
+    <path class="wk" d="M132 73 C124 71 117 71 106 73"/>
+    <path class="wk" d="M132 75 C124 75 117 76 107 79"/>
+    <path class="wk" d="M133 77 C126 78 120 80 111 85"/>
+    <path class="wk" d="M148 73 C156 71 163 71 174 73"/>
+    <path class="wk" d="M148 75 C156 75 163 76 173 79"/>
+    <path class="wk" d="M147 77 C154 78 160 80 169 85"/>
+    <!-- puntini dei baffi -->
+    <circle cx="134" cy="73.5" r=".6" fill="#b8611f"/><circle cx="133.5" cy="75.8" r=".6" fill="#b8611f"/>
+    <circle cx="146" cy="73.5" r=".6" fill="#b8611f"/><circle cx="146.5" cy="75.8" r=".6" fill="#b8611f"/>
+    <!-- collarino e campanella -->
+    <path d="M121 80 Q140 92 159 80" fill="none" stroke="#13604d" stroke-width="6" stroke-linecap="round"/>
+    <path d="M121 80 Q140 92 159 80" fill="none" stroke="#2aa882" stroke-width="3.6" stroke-linecap="round"/>
+    <g class="bell">
+      <circle cx="140" cy="90.5" r="4" fill="#f2c94c" stroke="#9a7414" stroke-width="1.1"/>
+      <path d="M137.4 91.5 h5.2 M140 91.5 v2.6" stroke="#9a7414" stroke-width=".9" stroke-linecap="round"/>
+      <circle cx="138.6" cy="89" r="1" fill="#fff" opacity=".7"/>
+    </g>
+  </g>
+</svg>

@@ -6,6 +6,7 @@
 <p>
   <a href="mailto:rgiuseppe530@gmail.com"><img src="btn-email.svg" height="40" alt="Email"></a>
   <a href="https://www.linkedin.com/in/giuseppe-russo-959477231/"><img src="btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/giuse_russ._.ll/"><img src="btn-instagram.svg" height="40" alt="Instagram"></a>
 </p>
 
 ## 👋 Chi sono

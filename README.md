@@ -6,10 +6,11 @@
 </picture>
 
 <p>
-  <picture><source media="(max-width: 600px)" srcset="empty.svg"><img align="right" src="bug-v2.svg" height="104" alt="Un bug che cammina"></picture>
-  <a href="mailto:rgiuseppe530@gmail.com"><img src="btn-email.svg" height="40" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/giuseppe-russo-959477231/"><img src="btn-linkedin.svg" height="40" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/giuse_russ._.ll/"><img src="btn-instagram.svg" height="40" alt="Instagram"></a>
+  <picture><source media="(max-width: 600px)" srcset="empty-v2.svg"><img align="right" src="bug-v2.svg" height="104" alt="Un bug che cammina"></picture>
+  <a href="mailto:rgiuseppe530@gmail.com"><picture><source media="(max-width: 600px)" srcset="btn-email-m.svg"><img src="btn-email.svg" height="40" alt="Email"></picture></a>
+  <a href="https://www.linkedin.com/in/giuseppe-russo-959477231/"><picture><source media="(max-width: 600px)" srcset="btn-linkedin-m.svg"><img src="btn-linkedin.svg" height="40" alt="LinkedIn"></picture></a>
+  <a href="https://www.instagram.com/giuse_russ._.ll/"><picture><source media="(max-width: 600px)" srcset="btn-instagram-m.svg"><img src="btn-instagram.svg" height="40" alt="Instagram"></picture></a>
+  <a href="https://github.com/giusopo/giusopo/raw/main/CV-Giuseppe-Russo.pdf"><picture><source media="(max-width: 600px)" srcset="btn-cv-m.svg"><img src="btn-cv.svg" height="40" alt="Scarica il CV"></picture></a>
 </p>
 
 ## 👋 Chi sono

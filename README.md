@@ -1,10 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" width="100%" alt="Ciao, sono Giuseppe · Software engineering, architetture e agenti AI">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="header-mobile-dark-v3.svg">
+  <source media="(max-width: 600px)" srcset="header-mobile-light-v3.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark-v3.svg">
+  <img src="header-light-v3.svg" width="100%" alt="Ciao, sono Giuseppe · Software engineering, automazione e agenti AI">
 </picture>
 
 <p>
-  <img align="right" src="bug-v2.svg" height="104" alt="Un bug che cammina">
+  <picture><source media="(max-width: 600px)" srcset="empty.svg"><img align="right" src="bug-v2.svg" height="104" alt="Un bug che cammina"></picture>
   <a href="mailto:rgiuseppe530@gmail.com"><img src="btn-email.svg" height="40" alt="Email"></a>
   <a href="https://www.linkedin.com/in/giuseppe-russo-959477231/"><img src="btn-linkedin.svg" height="40" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/giuse_russ._.ll/"><img src="btn-instagram.svg" height="40" alt="Instagram"></a>
